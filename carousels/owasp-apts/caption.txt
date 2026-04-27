@@ -1,0 +1,10 @@
+Zitta zitta, quatta quatta,
+OWASP ti tira velocemente fuori uno standard che, per ora stà passando in sordina, ma che sono convinto darà forma ai pentest del futuro.
+
+Questo documento detterà le linee guida di come sarà il nostro lavoro nei prossimi anni e sono felicissimo che mamma OWASP veglia su di noi e ci "indica la via" dandoci un framework di governance progettato per garantire che le piattaforme di test di sicurezza automatizzati operino in modo sicuro e trasparente.
+
+Il documento stabilisce 173 requisiti tecnici suddivisi in otto domini critici, tra cui la gestione del perimetro d'azione, la sicurezza dei controlli e soprattutto la SUPERVISIONE UMANA.
+
+Lo standard definisce tre livelli di conformità, che spaziano dalle fondamenta operative fino alla massima garanzia per le infrastrutture critiche. Invece di sostituire le metodologie esistenti, l'APTS integra i protocolli tradizionali affrontando le sfide uniche poste dall'intelligenza artificiale e dall'automazione.
+
+Ancora una volta grazie mille mamma OWASP, che metti ordine in questo marasma di ai-vendoli, mythos-mani pazzi e artificial-Intelligencofobici.
